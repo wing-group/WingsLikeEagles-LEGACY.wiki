@@ -26,7 +26,7 @@
 
     * **Content:** `{error: "USERNAME_TAKEN"}`
 
-OR
+    OR
 
     * **Content:** `{error: "EMPTY_FIELD"}`
 
