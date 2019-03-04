@@ -20,7 +20,7 @@
 
 * **Success Response**
 
-      **Content:** `{error: null}`
+    * **Content:** `{error: null}`
 
 * **Error Response:**
 
