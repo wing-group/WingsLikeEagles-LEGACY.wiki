@@ -35,6 +35,7 @@
 * **Data Params**
 
   `tag_name`- The name of the tag
+
   `tag_color` - The color of the tag
 
 * **Success Response**
