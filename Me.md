@@ -1,0 +1,42 @@
+**Get Profile Information**
+----
+* **URL**
+
+    /me
+
+* **Method**
+
+    `GET`
+
+* **Success Response**
+
+    * **Content:** 
+
+     `{first_name: John,
+       last_name: Doe,
+       username: johndoe123,
+       reputation: 123}`
+
+* **Error Response:**
+
+    * **Content:** `{error: "NOT_AUTHORIZED"}`
+
+**Get Tagged Verses**
+----
+* **URL**
+
+    /me/tagged_verses
+
+* **Method**
+
+    `GET`
+
+* **Success Response**
+
+    * **Content:** 
+     `{tagged_verses: [Verse Object], [Verse Object]}`
+
+* **Error Response:**
+
+    * **Content:** 
+      `{error: "NOT_AUTHORIZED"}`
