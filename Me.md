@@ -59,3 +59,26 @@
 
     * **Content:** 
       `{error: "NOT_AUTHORIZED"}`
+
+**Get Tagged Verses**
+----
+* **URL**
+
+    /me/change_password
+
+* **Method**
+
+    `POST`
+* **Data Params**
+  `old_password`- User's old password
+  `new_password` - The User's new password
+
+* **Success Response**
+
+    * **Content:** 
+     `{error: Null}`
+
+* **Error Response:**
+
+    * **Content:** 
+      `{error: "NOT_AUTHORIZED"}`
