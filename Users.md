@@ -51,3 +51,23 @@
 * **Error Response:**
 
     * **Content:** `{error: "USER_NOT_FOUND"}`
+
+**DELETE User**
+----
+* **URL**
+
+    /users/:id
+
+* **Method**
+
+    `DELETE`
+
+* **Success Response**
+
+    * **Content:** 
+
+     `{error: NONE}`
+
+* **Error Response:**
+
+    * **Content:** `{error: "USER_NOT_FOUND"}`
