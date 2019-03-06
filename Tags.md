@@ -2,7 +2,7 @@
 ----
 * **URL**
 
-    /tags
+    /tags/
 
 * **Method**
 
