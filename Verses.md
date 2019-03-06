@@ -22,7 +22,7 @@
     * **Content:** 
       `{error: "NOT_AUTHORIZED"}`
 
-**Get A Verse**
+**Get Verse**
 ----
 * **URL**
 
