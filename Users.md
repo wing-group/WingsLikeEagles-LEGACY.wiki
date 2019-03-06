@@ -2,7 +2,7 @@
 ----
 * **URL**
 
-    /users/create
+    /users/
 
 * **Method**
 
@@ -45,15 +45,10 @@
     * **Content:** 
 
      `{first_name: John,
-       last_name: Doe}`
+       last_name: Doe,
+       username: johndoe123,
+       reputation: 123}`
 
 * **Error Response:**
 
-    * **Content:** `{error: "USERNAME_TAKEN"}`
-
-    OR
-
-    * **Content:** `{error: "EMPTY_FIELD"}`
-
-      
-
+    * **Content:** `{error: "USER_NOT_FOUND"}`
