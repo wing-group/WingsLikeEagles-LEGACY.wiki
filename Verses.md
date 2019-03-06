@@ -45,3 +45,27 @@
 
     * **Content:** 
       `{error: "NOT_AUTHORIZED"}`
+
+**Toggle Verse Tag**
+----
+* **URL**
+
+    /verses/:id/tag
+
+* **Method**
+
+    `POST`
+
+* **Data Params**
+  
+  `tag`- The tag to toggle on the verse
+
+* **Success Response**
+
+    * **Content:** 
+     `{error: Null}`
+
+* **Error Response:**
+
+    * **Content:** 
+      `{error: "NOT_AUTHORIZED"}`
