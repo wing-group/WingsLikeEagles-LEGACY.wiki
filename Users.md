@@ -65,9 +65,12 @@
 * **Success Response**
 
     * **Content:** 
-
-     `{error: NONE}`
+       `{error: NONE}`
 
 * **Error Response:**
 
-    * **Content:** `{error: "USER_NOT_FOUND"}`
+    * **Content:** 
+      `{error: "USER_NOT_FOUND"}`
+    
+    * **Content:**
+      `{error: "NOT_AUTHORIZED"}`
