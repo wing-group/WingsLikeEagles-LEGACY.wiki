@@ -2,7 +2,7 @@
 ----
 * **URL**
 
-    /users/autheticate
+    /auth
 
 * **Method**
 
