@@ -16,7 +16,7 @@
 * **Success Response**
 
     * **Content:** 
-      `{error: "NONE", access_token: "8fja02O3kdkamG0qw9r9q"}`
+      `{error: Null, access_token: "8fja02O3kdkamG0qw9r9q"}`
 
 * **Error Response:**
 
