@@ -52,7 +52,7 @@
 
     * **Content:** `{error: "USER_NOT_FOUND"}`
 
-**DELETE User**
+**Delete User**
 ----
 * **URL**
 
