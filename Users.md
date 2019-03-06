@@ -43,8 +43,7 @@
 * **Success Response**
 
     * **Content:** 
-
-     `{first_name: John,
+      `{first_name: John,
        last_name: Doe,
        username: johndoe123,
        reputation: 123}`
