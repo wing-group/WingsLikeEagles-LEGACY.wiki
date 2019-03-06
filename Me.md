@@ -20,6 +20,26 @@
 
     * **Content:** `{error: "NOT_AUTHORIZED"}`
 
+**Delete Account**
+----
+* **URL**
+
+    /me/delete_account
+
+* **Method**
+
+    `POST`
+
+* **Success Response**
+
+    * **Content:** 
+     `{error: Null}`
+
+* **Error Response:**
+
+    * **Content:** 
+      `{error: "NOT_AUTHORIZED"}`
+
 **Get Tagged Verses**
 ----
 * **URL**
