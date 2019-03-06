@@ -11,7 +11,6 @@
 * **Success Response**
 
     * **Content:** 
-
      `{first_name: John,
        last_name: Doe,
        username: johndoe123,
