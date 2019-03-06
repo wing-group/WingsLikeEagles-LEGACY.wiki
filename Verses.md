@@ -15,9 +15,9 @@
 * **Success Response**
 
     * **Content:** 
-
      `{verses: [[Verse Object], [Verse Object], [Verse Object]]}`
 
 * **Error Response:**
 
-    * **Content:** `{error: "NOT_AUTHORIZED"}`
+    * **Content:** 
+      `{error: "NOT_AUTHORIZED"}`
