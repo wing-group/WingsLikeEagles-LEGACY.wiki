@@ -1,4 +1,7 @@
 **Create User**
+
+Registers a new user
+
 ----
 * **URL**
 
