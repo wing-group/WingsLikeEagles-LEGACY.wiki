@@ -11,9 +11,9 @@
 * **Success Response**
 
     * **Content:** 
-     `{first_name: John,
-       last_name: Doe,
-       username: johndoe123,
+     `{first_name: "John",
+       last_name: "Doe",
+       username: "johndoe123",
        reputation: 123}`
 
 * **Error Response:**
@@ -74,7 +74,7 @@
 
   `old_password`- User's old password
 
-  `new_password` - The User's new password
+  `new_password` - The user's new password
 
 * **Success Response**
 
