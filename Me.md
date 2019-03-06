@@ -71,7 +71,9 @@
     `PATCH`
 
 * **Data Params**
+
   `old_password`- User's old password
+
   `new_password` - The User's new password
 
 * **Success Response**
