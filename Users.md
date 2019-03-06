@@ -30,5 +30,30 @@
 
     * **Content:** `{error: "EMPTY_FIELD"}`
 
+**Get User**
+----
+* **URL**
+
+    /users/:id
+
+* **Method**
+
+    `GET`
+
+* **Success Response**
+
+    * **Content:** 
+
+     `{first_name: John,
+       last_name: Doe}`
+
+* **Error Response:**
+
+    * **Content:** `{error: "USERNAME_TAKEN"}`
+
+    OR
+
+    * **Content:** `{error: "EMPTY_FIELD"}`
+
       
 
