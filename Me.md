@@ -60,7 +60,7 @@
     * **Content:** 
       `{error: "NOT_AUTHORIZED"}`
 
-**Get Tagged Verses**
+**Change Password**
 ----
 * **URL**
 
@@ -68,7 +68,8 @@
 
 * **Method**
 
-    `POST`
+    `PATCH`
+
 * **Data Params**
   `old_password`- User's old password
   `new_password` - The User's new password
