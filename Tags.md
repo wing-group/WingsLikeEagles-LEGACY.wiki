@@ -47,3 +47,23 @@
 
     * **Content:** 
       `{error: "NOT_AUTHORIZED"}`
+
+**Delete Tag**
+----
+* **URL**
+
+    /tags/:id/
+
+* **Method**
+
+    `DELETE`
+
+* **Success Response**
+
+    * **Content:** 
+     `{error: Null}`
+
+* **Error Response:**
+
+    * **Content:** 
+      `{error: "NOT_AUTHORIZED"}`
