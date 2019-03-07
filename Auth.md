@@ -23,7 +23,7 @@
     * **Content:** 
       `{error: "INVALID_PASSWORD"}`
 
-OR 
+    OR 
 
     * **Content:**
       `{error: "EMAIL_NOT_FOUND"}`
