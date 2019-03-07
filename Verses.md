@@ -15,7 +15,7 @@
 * **Success Response**
 
     * **Content:** 
-     `{verses: [[Verse Object], [Verse Object], [Verse Object]]}`
+     `{error: verses: [[Verse Object], [Verse Object], [Verse Object]]}`
 
 * **Error Response:**
 
@@ -35,7 +35,8 @@
 * **Success Response**
 
     * **Content:** 
-     `{book: REV,
+     `{error: Null,
+       book: REV,
        chapter: 3,
        verse: 20, 
        content: "See! I stand at the door and knock. If anyone hears my voice and opens the door, I will come in to him and eat with him, and he with me.",
