@@ -16,9 +16,14 @@
 * **Success Response**
 
     * **Content:** 
-      `{error: Null, access_token: "8fja02O3kdkamG0qw9r9q"}`
+      `{error: Null}`
 
 * **Error Response:**
 
     * **Content:** 
       `{error: "INVALID_PASSWORD"}`
+
+OR 
+
+    * **Content:**
+      `{error: "EMAIL_NOT_FOUND"}`
