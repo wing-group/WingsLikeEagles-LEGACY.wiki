@@ -14,6 +14,8 @@
 
     `last_name` - The last name of the new user
 
+    `email` - The email of the new user    
+
     `username` - The username of the new user
 
     `password` - The password of the new user
