@@ -53,7 +53,7 @@
 * **Success Response**
 
     * **Content:** 
-     `{tagged_verses: [Verse Object], [Verse Object]}`
+     `{tagged_verses: [[Verse Object], [Verse Object]]}`
 
 * **Error Response:**
 
