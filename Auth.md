@@ -17,16 +17,10 @@
     * **Code:**
       **400**
     * **Content:** 
-      `{error: Null}`
+      `{}`
 
 * **Error Response:**
     * **Code:**
       **401**
     * **Content:** 
-      `Invalid Password`
-
-    OR 
-    * **Code:**
-      **401**
-    * **Content:**
-      `{error: "EMAIL_NOT_FOUND"}`
+      `Invalid Email Or Password`
