@@ -21,16 +21,14 @@
     `password` - The password of the new user
 
 * **Success Response**
-
-    * **Content:** `{error: Null}`
+    * **Code:**
+      **200**
+    * **Content:** `{}`
 
 * **Error Response:**
-
-    * **Content:** `{error: "USERNAME_TAKEN"}`
-
-    OR
-
-    * **Content:** `{error: "EMPTY_FIELD"}`
+    * **Code:**
+      **400**
+    * **Content:** `Username Taken`
 
 **Get User**
 ----
