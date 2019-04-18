@@ -68,12 +68,15 @@
     * **Code:**
       **200**
     * **Content:** 
-       `{error: NONE}`
+       `{}`
 
 * **Error Response:**
-
+    * **Code:**
+      **400**
     * **Content:** 
-      `{error: "USER_NOT_FOUND"}`
-    
+      `User Not Found`
+OR
+    * **Code:**
+      **403**
     * **Content:**
-      `{error: "NOT_AUTHORIZED"}`
+      `Not Authorized`
