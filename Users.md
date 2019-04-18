@@ -41,7 +41,8 @@
     `GET`
 
 * **Success Response**
-
+    * **Code:**
+      **200**
     * **Content:** 
       `{first_name: John,
        last_name: Doe,
@@ -49,8 +50,9 @@
        reputation: 123}`
 
 * **Error Response:**
-
-    * **Content:** `{error: "USER_NOT_FOUND"}`
+    * **Code:**
+      **400**
+    * **Content:** `User Not Found`
 
 **Delete User**
 ----
@@ -63,7 +65,8 @@
     `DELETE`
 
 * **Success Response**
-
+    * **Code:**
+      **200**
     * **Content:** 
        `{error: NONE}`
 
