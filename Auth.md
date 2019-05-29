@@ -1,4 +1,4 @@
-**Get Access Token**
+**Login**
 ----
 * **URL**
 
@@ -14,13 +14,7 @@
   `password: ` - The user's password 
 
 * **Success Response**
-    * **Code:**
-      **400**
-    * **Content:** 
-      `{}`
+      `null`
 
-* **Error Response:**
-    * **Code:**
-      **401**
-    * **Content:** 
-      `Invalid Email Or Password`
+* **API Errors**
+  * `2: INVALID_EMAIL_OR_PASSWORD`
