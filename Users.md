@@ -21,14 +21,12 @@
     `password` - The password of the new user
 
 * **Success Response**
-    * **Code:**
-      **200**
-    * **Content:** `{}`
+    
+  `null`
 
-* **Error Response:**
-    * **Code:**
-      **400**
-    * **Content:** `Username Taken`
+* **API Errors**
+    
+  `3: ERROR_CREATING_USER`
 
 **Get User**
 ----
@@ -41,18 +39,17 @@
     `GET`
 
 * **Success Response**
-    * **Code:**
-      **200**
-    * **Content:** 
-      `{first_name: John,
-       last_name: Doe,
-       username: johndoe123,
-       reputation: 123}`
 
-* **Error Response:**
-    * **Code:**
-      **400**
-    * **Content:** `User Not Found`
+   `{first_name: John,
+   last_name: Doe,
+   username: johndoe123,
+   reputation: 123}`
+
+* **API Errors**
+    
+  `0: USER_NOT_FOUND`
+
+  `1: ERROR_GETTING_USER`
 
 **Delete User**
 ----
@@ -65,18 +62,12 @@
     `DELETE`
 
 * **Success Response**
-    * **Code:**
-      **200**
-    * **Content:** 
-       `{}`
+    
+  `null`
 
-* **Error Response:**
-    * **Code:**
-      **400**
-    * **Content:** 
-      `User Not Found`
-OR
-    * **Code:**
-      **403**
-    * **Content:**
-      `Not Authorized`
+* **API Errors**
+    
+  `0: USER_NOT_FOUND`
+
+  `4: ERROR_DELETING_USER`
+  
