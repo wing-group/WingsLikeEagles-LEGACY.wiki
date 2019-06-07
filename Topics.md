@@ -1,8 +1,8 @@
-**Query Tags**
+**Query Topics**
 ----
 * **URL**
 
-    /tags/
+    /topics/
 
 * **Method**
 
@@ -10,23 +10,23 @@
 
 * **URL Params**
 
-  `query`(optional)- Get tags matching a search term
+  `query`(optional)- Get topics matching a search term
 
 * **Success Response**
 
     * **Content:** 
-     `{tags: [[Tag Object], [Tag Object], [Tag Object]]}`
+     `{topics: [[Topic Object], [Topic Object], [Topic Object]]}`
 
 * **Error Response:**
 
     * **Content:** 
       `{error: "NOT_AUTHORIZED"}`
 
-**Create Tag**
+**Create Topic**
 ----
 * **URL**
 
-    /tags/
+    /topics/
 
 * **Method**
 
@@ -34,9 +34,11 @@
 
 * **Data Params**
 
-  `tag_name`- The name of the tag
+  `topic_name`- The name of the topic
 
-  `tag_color` - The color of the tag
+  `topic_description` - An _optional_, short description
+
+  `topic_color` - The color of the topic
 
 * **Success Response**
 
@@ -48,11 +50,11 @@
     * **Content:** 
       `{error: "NOT_AUTHORIZED"}`
 
-**Delete Tag**
+**Delete Topic**
 ----
 * **URL**
 
-    /tags/:id/
+    /topics/:id/
 
 * **Method**
 
