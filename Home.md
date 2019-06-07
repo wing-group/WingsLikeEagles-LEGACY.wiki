@@ -4,6 +4,6 @@
 * [/me/](Me) - Get and update information about logged in user
 * [/auth/](Auth) - Authenticate user
 * [/users/](Users) - Get and update information about users
-* [/tags/](Tags) - Get and update information about tags
+* [/topics/](Topics) - Get and update information about topics
 * [/verses/](Verses) - Get and update information about verses
 
