@@ -10,7 +10,7 @@
 
 * **URL Params**
 
-  `tag:`- Get verses tagged with the specified tag
+  `topic:`- Get verses tagged with the specified topic
 
 * **Success Response**
 
@@ -47,11 +47,11 @@
     * **Content:** 
       `{error: "NOT_AUTHORIZED"}`
 
-**Toggle Verse Tag**
+**Toggle Verse Topic**
 ----
 * **URL**
 
-    /verses/:id/tag
+    /verses/:id/topic
 
 * **Method**
 
@@ -59,7 +59,7 @@
 
 * **Data Params**
   
-  `tag`- The tag to toggle on the verse
+  `topic`- The topic to toggle on the verse
 
 * **Success Response**
 
