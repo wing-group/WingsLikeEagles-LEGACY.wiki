@@ -1,6 +1,6 @@
 **Get a Verse**
-Retrieves the specified verse from the server
 ----
+Retrieves the specified verse from the server
 * **URL**
 
     /verses/:id
@@ -24,8 +24,8 @@ Retrieves the specified verse from the server
        tags: [[Tag Object], [Tag Object], [Tag Object]]}`
 
 **Get Section of Verses**
-Retrieves a passage of scripture starting and ending with the specified verses
 ----
+Retrieves a passage of scripture starting and ending with the specified verses
 * **URL**
 
     /verses/:id&:until
