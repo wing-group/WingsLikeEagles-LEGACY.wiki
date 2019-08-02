@@ -1,28 +1,5 @@
-**Query Verses**
-----
-* **URL**
-
-    /verses/
-
-* **Method**
-
-    `GET`
-
-* **URL Params**
-
-  `topic:`- Get verses tagged with the specified topic
-
-* **Success Response**
-
-    * **Content:** 
-     `{error: verses: [[Verse Object], [Verse Object], [Verse Object]]}`
-
-* **Error Response:**
-
-    * **Content:** 
-      `{error: "NOT_AUTHORIZED"}`
-
-**Get Verse**
+**Get a Verse**
+Retrieves the specified verse from the server
 ----
 * **URL**
 
@@ -32,15 +9,74 @@
 
     `GET`
 
+* **URL Params**
+
+  `id:`- Verse id indicating desired verse
+
 * **Success Response**
 
     * **Content:** 
-     `{error: Null,
-       book: REV,
+     `{book: REV,
        chapter: 3,
        verse: 20, 
        content: "See! I stand at the door and knock. If anyone hears my voice and opens the door, I will come in to him and eat with him, and he with me.",
+
        tags: [[Tag Object], [Tag Object], [Tag Object]]}`
+
+**Get Section of Verses**
+Retrieves a passage of scripture starting and ending with the specified verses
+----
+* **URL**
+
+    /verses/:id&:until
+
+* **Method**
+
+    `GET`
+
+* **URL Params**
+
+  `id:`- Verse id indicating first verse in range
+  `until` - Verse id indicating last verse in range
+
+* **Success Response**
+
+    * **Content:** 
+     `[{book: REV,
+       chapter: 3,
+       verse: 20, 
+       content: "See! I stand at the door and knock. If anyone hears my voice and opens the door, I will come in to him and eat with him, and he with me.",
+       tags: [[Tag Object], [Tag Object], [Tag Object]]},
+       {book: REV,
+       chapter: 3,
+       verse: 21, 
+       content: "Whatever this verse is.",
+       tags: [[Tag Object], [Tag Object], [Tag Object]]}],
+`
+
+* **Error Response:**
+
+    * **Content:** 
+      `{error: "NOT_AUTHORIZED"}`
+
+**Get Verses by Topic id**
+----
+* **URL**
+
+    /verses/topic/:id
+
+* **Method**
+
+    `GET`
+
+* **URL Params**
+
+  `id:`- Topic id associated with desired verses
+
+* **Success Response**
+
+    * **Content:** 
+     `{verses: [[Verse Object], [Verse Object], [Verse Object]]}`
 
 * **Error Response:**
 
@@ -51,7 +87,7 @@
 ----
 * **URL**
 
-    /verses/:id/topic
+    /verses/topic/:id
 
 * **Method**
 
@@ -59,7 +95,7 @@
 
 * **Data Params**
   
-  `topic`- The topic to toggle on the verse
+  `id`- The topic to toggle on the verse
 
 * **Success Response**
 
