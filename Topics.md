@@ -1,4 +1,5 @@
-**Query Topics**
+**Get Topics**
+Retrieves a Topic Object for every defined topic
 ----
 * **URL**
 
@@ -8,14 +9,35 @@
 
     `GET`
 
-* **URL Params**
-
-  `query`(optional)- Get topics matching a search term
-
 * **Success Response**
 
     * **Content:** 
      `{topics: [[Topic Object], [Topic Object], [Topic Object]]}`
+
+* **Error Response:**
+
+    * **Content:** 
+      `{error: "NOT_AUTHORIZED"}`
+
+**Get Specific Topic**
+Retrieves a specific topic by the specified topic id
+----
+* **URL**
+
+    /topics/:id
+
+* **Method**
+
+    `GET`
+
+* **URL Params**
+
+  `id` - Topic id
+
+* **Success Response**
+
+    * **Content:** 
+     `{topic: [Topic Object]}`
 
 * **Error Response:**
 
@@ -37,8 +59,6 @@
   `topic_name`- The name of the topic
 
   `topic_description` - An _optional_, short description
-
-  `topic_color` - The color of the topic
 
 * **Success Response**
 
