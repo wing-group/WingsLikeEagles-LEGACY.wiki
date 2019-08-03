@@ -54,7 +54,7 @@ Retrieves a passage of scripture starting and ending with the specified verses
        chapter: 3,
        verse: 21, 
        content: "Whatever this verse is.",
-       tags: [[Tag Object], [Tag Object], [Tag Object]]}],
+       tags: [[Tag Object], [Tag Object], [Tag Object]]}]
 `
 
 * **Error Response:**
