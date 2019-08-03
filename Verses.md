@@ -40,6 +40,7 @@ Retrieves a passage of scripture starting and ending with the specified verses
 * **URL Params**
 
   `id:`- Verse id indicating first verse in range
+
   `until` - Verse id indicating last verse in range
 
 * **Success Response**
