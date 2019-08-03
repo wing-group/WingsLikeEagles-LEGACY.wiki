@@ -1,6 +1,6 @@
 **Get Topics**
-Retrieves a Topic Object for every defined topic
 ----
+Retrieves a Topic Object for every defined topic
 * **URL**
 
     /topics/
@@ -20,8 +20,8 @@ Retrieves a Topic Object for every defined topic
       `{error: "NOT_AUTHORIZED"}`
 
 **Get Specific Topic**
-Retrieves a specific topic by the specified topic id
 ----
+Retrieves a specific topic by the specified topic id
 * **URL**
 
     /topics/:id
@@ -74,7 +74,7 @@ Retrieves a specific topic by the specified topic id
 ----
 * **URL**
 
-    /topics/:id/
+    /topics/:id
 
 * **Method**
 
