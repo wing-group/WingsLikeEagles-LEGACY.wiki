@@ -29,6 +29,8 @@ Retrieves the specified verse from the server
 **Get Section of Verses**
 ----
 Retrieves a passage of scripture starting and ending with the specified verses
+
+(Section will not exceed chapter 
 * **URL**
 
     /verses/:id&:until
