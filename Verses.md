@@ -43,7 +43,7 @@ Retrieves a passage of scripture starting and ending with the specified verses
 
   `id:`- Verse id indicating first verse in range
 
-  `until` - Verse id indicating last verse in range
+  `until:` - Verse id indicating last verse in range
 
 * **Success Response**
 
@@ -101,7 +101,7 @@ Retrieves a passage of scripture starting and ending with the specified verses
 
 * **Data Params**
   
-  `id`- The topic to toggle on the verse
+  `id:`- The topic to toggle on the verse
 
 * **Success Response**
 
