@@ -40,26 +40,6 @@
     * **Content:** 
       `{error: "NOT_AUTHORIZED"}`
 
-**Get Tagged Verses**
-----
-* **URL**
-
-    /me/tagged_verses
-
-* **Method**
-
-    `GET`
-
-* **Success Response**
-
-    * **Content:** 
-     `{tagged_verses: [[Verse Object], [Verse Object]]}`
-
-* **Error Response:**
-
-    * **Content:** 
-      `{error: "NOT_AUTHORIZED"}`
-
 **Change Password**
 ----
 * **URL**
