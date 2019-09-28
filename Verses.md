@@ -33,7 +33,7 @@ Response:
            book: "Job",
            chapter: 1,
            verse: 21, 
-           text: "And said, Naked came I out of my mother's womb, and naked shall I return thither: the Lord gave, and the Lord hath taken away; blessed be the name of the Lord.",
+           text: "And he said, "Naked I came from my mother's womb, and naked shall I return. The Lord gave, and the Lord has taken away; blessed be the name of the Lord."",
            tags: [
                {Tag Object},
                {Tag Object}, 
@@ -107,7 +107,7 @@ Response:
            book: "Revelation",
            chapter: 3,
            verse: 19, 
-           text: "Behold, I stand at the door, and knock: if any man hear my voice, and open the door, I will come in to him, and will sup with him, and he with me.",
+           text: "As many as I love, I rebuke and chasten: be zealous therefore, and repent.",
            tags: [
                {Tag Object},
                {Tag Object}, 
