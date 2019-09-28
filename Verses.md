@@ -6,7 +6,7 @@ Retrieves the specified verse(s) from the server
 
     /verses/:id?until=verseID&version=ABBR
 
-Example: `/verses/2cori.4.16?until=2cori.4.18&version=KJV`
+Example: `/verses/2cori.4.16?until=2cori.4.18&version=NIV`
 
 * **Method**
 
@@ -145,8 +145,8 @@ Response:
            ]}
         ]}`
 
-**Toggle Verse Topic**
-----
+# Toggle Verse Tag
+
 * **URL**
 
     /verses/:id
